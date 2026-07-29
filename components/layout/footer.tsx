@@ -18,10 +18,12 @@ export function Footer({ locale }: FooterProps) {
           {/* Company Info */}
           <div>
             <div className="mb-4 flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded bg-orange font-bold text-white">
-                1st
-              </div>
-              <span className="text-xl font-bold">1stMach</span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/logo.png"
+                alt="Logo"
+                className="h-10 w-auto"
+              />
             </div>
             <p className="text-sm text-primary-foreground/70">
               Chendong Machinery Factory

@@ -12,21 +12,37 @@ interface HeroCarouselProps {
   locale: Locale;
 }
 
-const slides = [
+interface Slide {
+  titleKey: 'hero_slide1_title' | 'hero_slide2_title' | 'hero_slide3_title';
+  descKey: 'hero_slide1_desc' | 'hero_slide2_desc' | 'hero_slide3_desc';
+  bg: string;
+  bgImage?: string;
+  objectPosition?: string;
+  imgHeight?: string;
+  imgTop?: string;
+}
+
+const slides: Slide[] = [
   {
-    titleKey: 'hero_slide1_title' as const,
-    descKey: 'hero_slide1_desc' as const,
-    bg: 'from-navy via-navy-light to-navy-dark',
+    titleKey: 'hero_slide1_title',
+    descKey: 'hero_slide1_desc',
+    bg: '',
+    bgImage: '/images/hero/P1-M10.jpg',
+    objectPosition: 'center',
+    imgHeight: '100%',
+    imgTop: '0%',
   },
   {
-    titleKey: 'hero_slide2_title' as const,
-    descKey: 'hero_slide2_desc' as const,
-    bg: 'from-navy-dark via-navy to-navy-light',
+    titleKey: 'hero_slide2_title',
+    descKey: 'hero_slide2_desc',
+    bg: '',
+    bgImage: '/images/hero/P1-M40.jpg',
   },
   {
-    titleKey: 'hero_slide3_title' as const,
-    descKey: 'hero_slide3_desc' as const,
-    bg: 'from-navy-light via-navy-dark to-navy',
+    titleKey: 'hero_slide3_title',
+    descKey: 'hero_slide3_desc',
+    bg: '',
+    bgImage: '/images/hero/P1-M18.jpg',
   },
 ];
 
@@ -66,24 +82,32 @@ export function HeroCarousel({ locale }: HeroCarouselProps) {
           {slides.map((slide, index) => (
             <div
               key={index}
-              className={`relative flex h-full min-w-0 flex-[0_0_100%] items-center justify-center bg-gradient-to-br ${slide.bg}`}
+              className={`relative flex h-full min-w-0 flex-[0_0_100%] items-center justify-start overflow-hidden${slide.bgImage ? '' : ` bg-gradient-to-br ${slide.bg}`}`}
             >
-              {/* Background Pattern */}
-              <div className="absolute inset-0 opacity-10">
-                <div
-                  className="h-full w-full"
-                  style={{
-                    backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-                  }}
-                />
-              </div>
+              {/* Background Image + Dark Overlay (replaces gradient + pattern) */}
+              {slide.bgImage && (
+                <>
+                  <img
+                    src={slide.bgImage}
+                    alt=""
+                    className="absolute left-0 w-full object-cover"
+                    style={{
+                      height: slide.imgHeight ?? '100%',
+                      top: slide.imgTop ?? '0%',
+                      objectPosition: slide.objectPosition || 'center',
+                    }}
+                  />
+                  <div className="absolute inset-0 bg-black/50" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/30 to-transparent" />
+                </>
+              )}
 
               {/* Content */}
-              <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-                <h1 className="mb-6 text-balance text-4xl font-bold text-white sm:text-5xl md:text-6xl lg:text-7xl">
+              <div className="relative z-10 w-full max-w-xl px-6 pl-8 text-left sm:px-12 sm:pl-12 lg:max-w-2xl lg:pl-20">
+                <h1 className="mb-6 text-4xl font-bold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
                   {trans(slide.titleKey)}
                 </h1>
-                <p className="mx-auto mb-8 max-w-2xl text-pretty text-lg text-white/80 sm:text-xl">
+                <p className="mb-8 max-w-lg text-pretty text-lg text-white/90 sm:text-xl">
                   {trans(slide.descKey)}
                 </p>
                 <Link href={`/${locale}/quote`}>

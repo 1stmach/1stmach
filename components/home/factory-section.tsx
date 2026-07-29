@@ -37,9 +37,9 @@ export function FactorySection({ locale }: FactorySectionProps) {
 
   const stats = [
     { icon: Factory, value: '20,000', label: 'm²', desc: trans('stat_factory') },
-    { icon: Users, value: '200+', label: '', desc: trans('stat_employees') },
-    { icon: Award, value: '15+', label: '', desc: trans('stat_years') },
-    { icon: Truck, value: '80+', label: '', desc: trans('stat_countries') },
+    { icon: Users, value: '98%', label: '', desc: trans('stat_employees') },
+    { icon: Award, value: '20+', label: '', desc: trans('stat_years') },
+    { icon: Truck, value: '30+', label: '', desc: trans('stat_countries') },
   ];
 
   return (
@@ -66,12 +66,12 @@ export function FactorySection({ locale }: FactorySectionProps) {
           })}
         </div>
 
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div className="grid gap-12 lg:grid-cols-2">
           {/* Left: Factory Image with overlay */}
-          <div className="relative">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-xl">
+          <div className="relative h-full">
+            <div className="relative h-full overflow-hidden rounded-2xl shadow-xl">
               <Image
-                src="/images/factory/workshop.png"
+                src="/images/factory/工厂.jpg"
                 alt="Modern concrete pump manufacturing facility"
                 fill
                 className="object-cover"
@@ -108,32 +108,32 @@ export function FactorySection({ locale }: FactorySectionProps) {
               <p className="leading-relaxed">{trans('factory_desc3')}</p>
               <p className="font-medium text-foreground">{trans('factory_desc4')}</p>
             </div>
-
-            {/* Feature Cards */}
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {features.map((feature, index) => {
-                const Icon = feature.icon;
-                return (
-                  <Card 
-                    key={index} 
-                    className="group border-border/50 bg-background transition-all hover:border-orange/30 hover:shadow-md"
-                  >
-                    <CardContent className="p-4">
-                      <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-navy/10 transition-colors group-hover:bg-orange/10">
-                        <Icon className="h-5 w-5 text-navy transition-colors group-hover:text-orange" />
-                      </div>
-                      <h3 className="mb-1 font-semibold text-foreground">
-                        {trans(feature.titleKey)}
-                      </h3>
-                      <p className="text-sm leading-relaxed text-muted-foreground">
-                        {trans(feature.descKey)}
-                      </p>
-                    </CardContent>
-                  </Card>
-                );
-              })}
-            </div>
           </div>
+        </div>
+
+        {/* Feature Cards */}
+        <div className="mt-12 grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          {features.map((feature, index) => {
+            const Icon = feature.icon;
+            return (
+              <Card 
+                key={index} 
+                className="group border-border/50 bg-background transition-all hover:border-orange/30 hover:shadow-md"
+              >
+                <CardContent className="p-4">
+                  <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-navy/10 transition-colors group-hover:bg-orange/10">
+                    <Icon className="h-5 w-5 text-navy transition-colors group-hover:text-orange" />
+                  </div>
+                  <h3 className="mb-1 font-semibold text-foreground">
+                    {trans(feature.titleKey)}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {trans(feature.descKey)}
+                  </p>
+                </CardContent>
+              </Card>
+            );
+          })}
         </div>
       </div>
     </section>

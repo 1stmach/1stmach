@@ -27,10 +27,10 @@ export const translations = {
     // Hero Section
     hero_slide1_title: 'Mini Concrete Pump',
     hero_slide1_desc: 'Compact yet powerful, ideal for small to medium construction sites',
-    hero_slide2_title: 'Large Displacement Stationary Pump',
-    hero_slide2_desc: 'High-volume concrete delivery for large-scale infrastructure projects',
-    hero_slide3_title: 'Diesel Concrete Pump',
-    hero_slide3_desc: 'Independent power source, perfect for remote construction sites',
+    hero_slide2_title: 'Four-cylinder diesel concrete pump',
+    hero_slide2_desc: 'Diesel-powered, no need for external power supply. Suitable for mountainous areas, remote roads, water conservancy projects, construction sites with power shortages, and sites with unstable voltage.',
+    hero_slide3_title: 'Premium concrete pump',
+    hero_slide3_desc: 'Engineering is the top choice, featuring greater stability, greater durability, higher efficiency, less downtime, and lower long-term operation and maintenance costs.',
     hero_cta: 'GET QUOTE',
     
     // Factory Section
@@ -133,7 +133,7 @@ export const translations = {
     
     // Stats
     stat_factory: 'Production Area',
-    stat_employees: 'Professional Staff',
+    stat_employees: 'Customer Satisfaction',
     stat_years: 'Years Experience',
     stat_countries: 'Export Countries',
     factory_operational: 'Production Line Active',
@@ -153,10 +153,10 @@ export const translations = {
     // Hero Section
     hero_slide1_title: '小型混凝土泵',
     hero_slide1_desc: '体积小巧，功能强大，适用于中小型施工现场',
-    hero_slide2_title: '大排量固定泵',
-    hero_slide2_desc: '大容量混凝土输送，适用于大型基础设施项目',
-    hero_slide3_title: '柴油混凝土泵',
-    hero_slide3_desc: '独立动力源，适用于偏远施工现场',
+    hero_slide2_title: '四缸柴油混凝土泵',
+    hero_slide2_desc: '柴油动力，无需外接电源。适用于山区、偏远道路、水利工程、电力短缺的施工现场以及电压不稳定的场所。',
+    hero_slide3_title: '高端混凝土泵',
+    hero_slide3_desc: '工程首选，具有更高的稳定性、更强的耐久性、更高的效率、更少的停机时间，以及更低的长期运维成本。',
     hero_cta: '获取报价',
     
     // Factory Section
@@ -259,7 +259,7 @@ export const translations = {
     
     // Stats
     stat_factory: '生产面积',
-    stat_employees: '专业员工',
+    stat_employees: '客户满意度',
     stat_years: '行业经验',
     stat_countries: '出口国家',
     factory_operational: '生产线运行中',
@@ -279,10 +279,10 @@ export const translations = {
     // Hero Section
     hero_slide1_title: 'Мини бетононасос',
     hero_slide1_desc: 'Компактный и мощный, идеален для малых и средних строительных площадок',
-    hero_slide2_title: 'Стационарный насос большого объема',
-    hero_slide2_desc: 'Подача бетона большого объема для крупных инфраструктурных проектов',
-    hero_slide3_title: 'Дизельный бетононасос',
-    hero_slide3_desc: 'Независимый источник питания, идеален для удаленных строительных площадок',
+    hero_slide2_title: 'Четырехцилиндровый дизельный бетононасос',
+    hero_slide2_desc: 'Дизельное питание, не требует внешнего источника питания. Подходит для горных районов, удаленных дорог, гидротехнических сооружений, строительных площадок с дефицитом электроэнергии и объектов с нестабильным напряжением.',
+    hero_slide3_title: 'Премиальный бетононасос',
+    hero_slide3_desc: 'Инженерный топ-выбор, отличающийся большей стабильностью, большей долговечностью, более высокой эффективностью, меньшим временем простоя и более низкими долгосрочными затратами на эксплуатацию и обслуживание.',
     hero_cta: 'ЗАПРОСИТЬ ЦЕНУ',
     
     // Factory Section
@@ -385,7 +385,7 @@ export const translations = {
     
     // Stats
     stat_factory: 'Производственная площадь',
-    stat_employees: 'Профессиональный персонал',
+    stat_employees: 'Удовлетворенность клиентов',
     stat_years: 'Лет опыта',
     stat_countries: 'Экспорт в страны',
     factory_operational: 'Производственная линия активна',
@@ -405,10 +405,10 @@ export const translations = {
     // Hero Section
     hero_slide1_title: 'Bomba de Concreto Mini',
     hero_slide1_desc: 'Compacta pero potente, ideal para obras de construcción pequeñas y medianas',
-    hero_slide2_title: 'Bomba Estacionaria de Gran Desplazamiento',
-    hero_slide2_desc: 'Entrega de concreto de alto volumen para proyectos de infraestructura a gran escala',
-    hero_slide3_title: 'Bomba de Concreto Diésel',
-    hero_slide3_desc: 'Fuente de energía independiente, perfecta para sitios de construcción remotos',
+    hero_slide2_title: 'Bomba de concreto diésel de cuatro cilindros',
+    hero_slide2_desc: 'Energía diésel, no requiere fuente de alimentación externa. Adecuada para zonas montañosas, carreteras remotas, proyectos de conservación de agua, obras con escasez de energía y sitios con voltaje inestable.',
+    hero_slide3_title: 'Bomba de concreto premium',
+    hero_slide3_desc: 'La opción preferida en ingeniería, con mayor estabilidad, mayor durabilidad, mayor eficiencia, menos tiempo de inactividad y menores costos de operación y mantenimiento a largo plazo.',
     hero_cta: 'SOLICITAR COTIZACIÓN',
     
     // Factory Section
@@ -511,7 +511,7 @@ export const translations = {
     
     // Stats
     stat_factory: 'Área de Producción',
-    stat_employees: 'Personal Profesional',
+    stat_employees: 'Satisfacción del Cliente',
     stat_years: 'Años de Experiencia',
     stat_countries: 'Países de Exportación',
     factory_operational: 'Línea de Producción Activa',
@@ -531,10 +531,10 @@ export const translations = {
     // Hero Section
     hero_slide1_title: 'مضخة خرسانة صغيرة',
     hero_slide1_desc: 'صغيرة الحجم وقوية، مثالية لمواقع البناء الصغيرة والمتوسطة',
-    hero_slide2_title: 'مضخة ثابتة ذات إزاحة كبيرة',
-    hero_slide2_desc: 'توصيل خرسانة بحجم كبير لمشاريع البنية التحتية الكبيرة',
-    hero_slide3_title: 'مضخة خرسانة ديزل',
-    hero_slide3_desc: 'مصدر طاقة مستقل، مثالية لمواقع البناء النائية',
+    hero_slide2_title: 'مضخة خرسانة ديزل بأربع أسطوانات',
+    hero_slide2_desc: 'تعمل بالديزل، لا تحتاج إلى مصدر طاقة خارجي. مناسبة للمناطق الجبلية، والطرق النائية، ومشاريع الموارد المائية، ومواقع البناء التي تعاني من نقص في الطاقة، والمواقع ذات الجهد الكهربائي غير المستقر.',
+    hero_slide3_title: 'مضخة خرسانة فاخرة',
+    hero_slide3_desc: 'الخيار الأول في الهندسة، يتميز بثبات أكبر ومتانة أكبر وكفاءة أعلى ووقت توقف أقل وتكاليف تشغيل وصيانة أقل على المدى الطويل.',
     hero_cta: 'طلب عرض سعر',
     
     // Factory Section
@@ -637,7 +637,7 @@ export const translations = {
     
     // Stats
     stat_factory: 'مساحة الإنتاج',
-    stat_employees: 'الموظفون المحترفون',
+    stat_employees: 'رضا العملاء',
     stat_years: 'سنوات الخبرة',
     stat_countries: 'دول التصدير',
     factory_operational: 'خط الإنتاج نشط',
